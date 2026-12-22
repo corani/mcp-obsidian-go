@@ -78,4 +78,4 @@ These are required for connecting to the Obsidian Local REST API plugin.
 
 ## 📄 License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+This project is licensed under the MITNC-1.0 source-available license. See the [LICENSE](LICENSE) file for details.
